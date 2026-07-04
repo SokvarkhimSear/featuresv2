@@ -1,0 +1,28 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: rgb(71, 185, 223);
+    margin: 20px auto;
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: scale(1.1);
+    background: lightgreen;
+}
+
+.bounce {
+    animation: bounceAnim 0.5s;
+}
+
+@keyframes bounceAnim {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
